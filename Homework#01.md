@@ -24,7 +24,10 @@
 
 5. 지오레퍼런스 하기
  래스터에 지오레퍼런서를 눌려 지도그림을 불러와 GCP 테이블을 11개 찍었습니다.
+
 ![image](https://github.com/SeoSeona/seona/assets/144021445/3332a625-b8d3-404a-89ee-c74651e9a4cd)
+
  이후 지오레퍼런싱을 실행하였습니다.
+
 ![image](https://github.com/SeoSeona/seona/assets/144021445/10970f83-c812-44da-8ca9-ba512e7a3bf7)
 
