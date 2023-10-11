@@ -19,6 +19,7 @@
  ![image](https://github.com/SeoSeona/seona/assets/144021445/b9a3c96e-9b78-4b2f-8aaf-1cbc5bf37d8f)
 
 3. QGIS에 spreadsheet불러오기
+
 ![image](https://github.com/SeoSeona/seona/assets/144021445/fba383b7-d716-41da-b8f1-4c9adca2c993)
 
 ![image](https://github.com/SeoSeona/seona/assets/144021445/32dacb62-4f35-4e9b-9561-60f810e79714)
